@@ -1,6 +1,6 @@
 # GreenNest - Map Page Challenge
 
-GreenNest is a modern, responsive web application designed for property search and discovery. This project was developed as a challenge in creating a complex, interactive web interface.
+GreenNest is a modern, responsive web application designed for property search and discovery. This project was developed as a challenge in creating a complex, interactive web interface. The live deployment for this page can be found here [https://cryleafing.github.io/GreenNest/]
 ## The Challenge
 
 **Objective:** To design and build a functional, professional property search interface that mimics a real-world real estate platform.
